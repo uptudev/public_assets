@@ -21,9 +21,9 @@
      inkscape:pageopacity="0.0"
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
-     inkscape:zoom="0.42530393"
-     inkscape:cx="571.35611"
-     inkscape:cy="355.04022"
+     inkscape:zoom="0.60147059"
+     inkscape:cx="484.64548"
+     inkscape:cy="485.47677"
      inkscape:window-width="1920"
      inkscape:window-height="1027"
      inkscape:window-x="-8"
@@ -859,7 +859,7 @@
      id="text77">with_ptrs() + make_ref(i)</text>
   <text
      class="code-sm"
-     style="font-family:'GohuFont uni11 Nerd Font';white-space:pre;-inkscape-font-specification:'GohuFont uni11 Nerd Font, Normal';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:12px;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#9da7b3"
+     style="font-family:'GohuFont uni11 Nerd Font';white-space:pre;-inkscape-font-specification:'GohuFont uni11 Nerd Font, Normal';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.6667px;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#9da7b3"
      x="1000"
      y="238"
      id="text78">Span = tuple&lt;float* __restrict...&gt;</text>
@@ -888,7 +888,8 @@
      y2="364"
      stroke="#2d3a59"
      stroke-width="1"
-     id="line81" />
+     id="line81"
+     style="stroke:#f8f8f2;stroke-opacity:1" />
   <text
      class="code"
      style="font-family:'GohuFont uni11 Nerd Font';font-weight:normal;white-space:pre;-inkscape-font-specification:'GohuFont uni11 Nerd Font, Normal';font-style:normal;font-stretch:normal;font-variant:normal;font-size:12px;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal"
